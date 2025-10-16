@@ -1,4 +1,4 @@
-## Marco de Capacitación para Profesores/Mentores/Coachs: Pricing y Monetización para Startups
+## Pricing y Monetización para Startups
 
 La formación en *Pricing* y *Monetización* basada en el "Willingness to Pay" (WTP) con enfoque financiero es crucial para el éxito de las *startups*, especialmente en un entorno dinámico como el de Latam.
 
