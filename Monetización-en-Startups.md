@@ -2,7 +2,7 @@
 
 La formación en *Pricing* y *Monetización* basada en el "Willingness to Pay" (WTP) con enfoque financiero es crucial para el éxito de las *startups*, especialmente en un entorno dinámico como el de Latam.
 
-A continuación, se presenta un marco de referencia de alto nivel, alineado con estándares de universidades como Stanford, para capacitar a Profesores/Mentores/Coachs en tan solo tres sesiones virtuales de dos horas cada una (6 horas en total).
+A continuación, se presenta un marco de referencia de alto nivel, alineado con estándares de universidades como Stanford, para capacitar en tan solo tres sesiones virtuales de dos horas cada una (6 horas en total).
 
 **Objetivo General:** Que los participantes dominen el enfoque de *Value-Based Pricing* y la metodología del *Willingness to Pay (WTP)*, con herramientas financieras y estratégicas aplicables de inmediato por *startups* de Latam.
 
