@@ -73,8 +73,10 @@ Grupo | Título Temático | Capítulos Incluidos | Enfoque Principal
 
 
 <h2>Guía de Entendimiento de la Matemática Básica del PLG</h2>
-<html><head></head><body><p>Esta guía ha sido diseñada para ayudarte a construir una comprensión sólida de las métricas clave de la estrategia <em>Product-Led Growth</em> (PLG), siguiendo un camino que va desde la medición del valor del usuario hasta la justificación de los modelos de precios complejos.</p>
-<p>El PLG se basa en tres pilares fundamentales: Empatía, Generosidad y <strong>Métricas</strong>. Las métricas son la "señal" que permite a los gerentes de producto cuantificar el valor del usuario y la experiencia, siendo indicadores líderes para la futura monetización.</p>
+
+Esta guía ha sido diseñada para ayudarte a construir una comprensión sólida de las métricas clave de la estrategia <em>Product-Led Growth</em> (PLG), siguiendo un camino que va desde la medición del valor del usuario hasta la justificación de los modelos de precios complejos.</p>
+
+<p>El PLG se basa en tres pilares fundamentales: Empatía, Generosidad y <strong>Métricas</strong>. Las métricas son la "señal" que permite a los gerentes de producto cuantificar el valor del usuario y la experiencia, siendo indicadores líderes para la futura monetización.
 <hr>
 
 
