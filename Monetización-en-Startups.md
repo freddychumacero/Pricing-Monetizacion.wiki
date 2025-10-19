@@ -6,7 +6,7 @@ A continuación, se presenta un marco de referencia de alto nivel, alineado con 
 
 **Objetivo General:** Que los participantes dominen el enfoque de *Value-Based Pricing* y la metodología del *Willingness to Pay (WTP)*, con herramientas financieras y estratégicas aplicables de inmediato por *startups* de Latam.
 
-### Enfoque Pedagógico (Estándar Stanford/Emprendimiento)
+### Enfoque Pedagógico
 
 1.  **Fundamentación de Valor (Value-Based Focus):** El precio es un reflejo del valor percibido por el cliente, no primariamente de los costos o la competencia.
 2.  **Pragmatismo para Startups:** Herramientas y métricas accionables (MVP Pricing).
